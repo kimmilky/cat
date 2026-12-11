@@ -8,8 +8,8 @@
   --sub: #86707a;
   --faint: #b8a1aa;
   --line: #f2dbe3;
-  --me: #1c1a1f;
-  --me-ink: #ffffff;
+  --me: #f9d3df;
+  --me-ink: #1c1a1f;
   --ai: #ffffff;
   --ai-ink: #1c1a1f;
   --accent: #1c1a1f;
@@ -348,3 +348,5 @@ details.log summary { cursor: pointer; color: var(--sub); font-size: 13.5px; pad
 .tabs button.on { color: var(--ink); }
 .tabs button.on::after { content: "♪"; font-size: 9px; line-height: 1; color: var(--heart); margin-top: -1px; }
 .tabs button { padding-bottom: 3px; }
+.row.ai .bubble { border: 1px solid #e9c9d5; box-shadow: 0 1px 4px rgba(140, 92, 109, .18); }
+.row.me .bubble { border: 1px solid #e3aebf; box-shadow: 0 1px 4px rgba(140, 92, 109, .18); }
