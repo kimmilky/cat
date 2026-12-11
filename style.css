@@ -1,6 +1,6 @@
 /* 이현 — 카톡풍 메신저 */
 :root {
-  --chat-bg: #fdf2f7;
+  --chat-bg: #fdeef4;
   --page: #fff4f7;
   --surface: #ffffff;
   --surface-2: #fbe9ef;
@@ -343,7 +343,7 @@ details.log summary { cursor: pointer; color: var(--sub); font-size: 13.5px; pad
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* ---------- 이현 테마: 분홍 + 검정 포인트 + 음표 ---------- */
-.chat-scroll { background: var(--chat-bg) url("images/bg.jpg") center / cover no-repeat; }
+.chat-scroll { background: var(--chat-bg) url("images/bg.jpg") center bottom / cover no-repeat; }
 #hdName::after { content: " ♪"; color: var(--heart); font-weight: 400; }
 .tabs button.on { color: var(--ink); }
 .tabs button.on::after { content: "♪"; font-size: 9px; line-height: 1; color: var(--heart); margin-top: -1px; }
