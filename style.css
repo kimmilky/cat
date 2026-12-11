@@ -1,49 +1,53 @@
 /* 이현 — 카톡풍 메신저 */
 :root {
-  --chat-bg: #bacee0;
-  --page: #f4f5f7;
+  --chat-bg: #f8d3de;
+  --page: #fff4f7;
   --surface: #ffffff;
-  --surface-2: #f1f2f4;
-  --ink: #191919;
-  --sub: #6b7480;
-  --faint: #9aa3ad;
-  --line: #e3e5e8;
-  --me: #fee500;
-  --me-ink: #191919;
+  --surface-2: #fbe9ef;
+  --ink: #1c1a1f;
+  --sub: #86707a;
+  --faint: #b8a1aa;
+  --line: #f2dbe3;
+  --me: #1c1a1f;
+  --me-ink: #ffffff;
   --ai: #ffffff;
-  --ai-ink: #191919;
-  --accent: #fee500;
-  --accent-ink: #191919;
+  --ai-ink: #1c1a1f;
+  --accent: #1c1a1f;
+  --accent-ink: #ffffff;
   --danger: #e5484d;
-  --heart: #ff4d6d;
-  --chat-meta: #4f5f70;
-  --day-chip: rgba(0, 0, 0, .14);
+  --heart: #e0283f;
+  --chat-meta: #8c5c6d;
+  --day-chip: rgba(28, 26, 31, .72);
   --day-ink: #ffffff;
   --shadow: 0 8px 30px rgba(0, 0, 0, .18);
-  --paper: #fffdf6;
-  --paper-line: #efe6cf;
+  --paper: #fffafb;
+  --paper-line: #f4dce4;
   --r: 15px;
   --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --chat-bg: #1e252d;
-    --page: #16181b;
-    --surface: #23262b;
-    --surface-2: #2c3035;
-    --ink: #eceef0;
-    --sub: #a0a8b2;
-    --faint: #737c86;
-    --line: #34383e;
-    --ai: #363c44;
-    --ai-ink: #eceef0;
-    --chat-meta: #96a0ab;
-    --day-chip: rgba(255, 255, 255, .10);
-    --day-ink: #d6dbe0;
+    --chat-bg: #1d1a1d;
+    --page: #141214;
+    --surface: #221f22;
+    --surface-2: #2c282c;
+    --ink: #f3eaee;
+    --sub: #b39fa8;
+    --faint: #7d6d74;
+    --line: #352f34;
+    --ai: #2f2a2f;
+    --ai-ink: #f3eaee;
+    --chat-meta: #c08ea0;
+    --day-chip: rgba(247, 197, 211, .16);
+    --day-ink: #f7c5d3;
     --shadow: 0 8px 30px rgba(0, 0, 0, .5);
-    --paper: #26241f;
-    --paper-line: #3a362c;
+    --paper: #251f22;
+    --paper-line: #3c3036;
+    --me: #f7c5d3;
+    --me-ink: #1c1a1f;
+    --accent: #f7c5d3;
+    --accent-ink: #1c1a1f;
   }
 }
 
@@ -63,7 +67,7 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   display: flex; flex-direction: column; overflow: hidden;
 }
 @media (min-width: 520px) {
-  body { background: #d9dde2; }
+  body { background: #f3dfe6; }
   #app { box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 10px 40px rgba(0,0,0,.12); }
 }
 @media (min-width: 520px) and (prefers-color-scheme: dark) { body { background: #0d0e10; } }
@@ -90,11 +94,11 @@ main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
 /* 프사 */
 .av {
   width: 38px; height: 38px; border-radius: 15px; flex: none;
-  background: #9bb4cc center/cover no-repeat; color: #fff;
+  background: #1c1a1f center/cover no-repeat; color: #fff;
   display: grid; place-items: center; font-weight: 700; font-size: 15px; overflow: hidden;
 }
 .av.lg { width: 84px; height: 84px; border-radius: 32px; font-size: 32px; }
-@media (prefers-color-scheme: dark) { .av { background-color: #4b5866; } }
+@media (prefers-color-scheme: dark) { .av { background-color: #3a3238; } }
 
 /* ---------- 채팅 ---------- */
 .chat-scroll {
@@ -267,7 +271,7 @@ body.typing .tabs { display: none; }
   width: 100%; border: 1px solid var(--line); background: var(--surface-2); border-radius: 11px;
   padding: 10px 12px; outline: 0; line-height: 1.45;
 }
-.inp:focus, .ta:focus { border-color: #c9b400; background: var(--surface); }
+.inp:focus, .ta:focus { border-color: #1c1a1f; background: var(--surface); }
 .ta { resize: none; min-height: 80px; display: block; }
 .ta.big { min-height: 180px; }
 .ta.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; }
@@ -282,10 +286,10 @@ body.typing .tabs { display: none; }
 .switch input { opacity: 0; width: 100%; height: 100%; position: absolute; margin: 0; cursor: pointer; z-index: 1; }
 .switch span { position: absolute; inset: 0; border-radius: 15px; background: var(--line); transition: background .2s; }
 .switch span::after { content: ""; position: absolute; left: 3px; top: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: transform .2s; }
-.switch input:checked + span { background: #34c759; }
+.switch input:checked + span { background: #1c1a1f; }
 .switch input:checked + span::after { transform: translateX(20px); }
 .range-row { display: flex; gap: 10px; align-items: center; }
-.range-row input[type=range] { flex: 1; accent-color: #c9b400; }
+.range-row input[type=range] { flex: 1; accent-color: #1c1a1f; }
 .range-row .inp { width: 80px; text-align: center; }
 .profile-top { display: flex; align-items: center; gap: 16px; }
 .profile-top .btn-row { flex-direction: column; align-items: flex-start; }
@@ -313,11 +317,11 @@ details.log summary { cursor: pointer; color: var(--sub); font-size: 13.5px; pad
 .setup .lead { color: var(--sub); margin: 0 0 20px; }
 .steps { display: flex; gap: 6px; margin-bottom: 18px; }
 .steps i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
-.steps i.on { background: #c9b400; }
+.steps i.on { background: #1c1a1f; }
 .setup ol { padding-left: 20px; margin: 8px 0 0; color: var(--sub); font-size: 13.5px; }
 .setup ol li { margin: 3px 0; }
 .check { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; margin: 14px 0; }
-.check input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: #c9b400; flex: none; }
+.check input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: #1c1a1f; flex: none; }
 
 /* ---------- 겹치는 화면 ---------- */
 .panel {
@@ -366,3 +370,13 @@ details.log summary { cursor: pointer; color: var(--sub); font-size: 13.5px; pad
   max-width: min(90vw, 420px); text-align: center; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 60;
 }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- 이현 테마: 분홍 + 검정 포인트 + 음표 ---------- */
+.chat-scroll { background: var(--chat-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' fill='%231c1a1f' fill-opacity='.08'%3E%3Cg transform='translate(28 40) rotate(-12)'%3E%3Cellipse cx='8' cy='30' rx='8' ry='6' transform='rotate(-20 8 30)'/%3E%3Crect x='14' y='2' width='2.6' height='28'/%3E%3Cpath d='M16 2c4 6 12 8 10 18-1-6-5-9-10-10z'/%3E%3C/g%3E%3Cg transform='translate(112 104) rotate(10)'%3E%3Cellipse cx='7' cy='30' rx='7' ry='5.5' transform='rotate(-20 7 30)'/%3E%3Cellipse cx='29' cy='26' rx='7' ry='5.5' transform='rotate(-20 29 26)'/%3E%3Crect x='12.5' y='4' width='2.4' height='26'/%3E%3Crect x='34.5' y='0' width='2.4' height='26'/%3E%3Cpath d='M12.5 4l24.4-4v6l-24.4 4z'/%3E%3C/g%3E%3Ccircle cx='140' cy='36' r='2.5'/%3E%3Ccircle cx='50' cy='140' r='2'/%3E%3C/svg%3E") repeat; background-size: 180px; }
+@media (prefers-color-scheme: dark) {
+  .chat-scroll { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' fill='%23f7c5d3' fill-opacity='.07'%3E%3Cg transform='translate(28 40) rotate(-12)'%3E%3Cellipse cx='8' cy='30' rx='8' ry='6' transform='rotate(-20 8 30)'/%3E%3Crect x='14' y='2' width='2.6' height='28'/%3E%3Cpath d='M16 2c4 6 12 8 10 18-1-6-5-9-10-10z'/%3E%3C/g%3E%3Cg transform='translate(112 104) rotate(10)'%3E%3Cellipse cx='7' cy='30' rx='7' ry='5.5' transform='rotate(-20 7 30)'/%3E%3Cellipse cx='29' cy='26' rx='7' ry='5.5' transform='rotate(-20 29 26)'/%3E%3Crect x='12.5' y='4' width='2.4' height='26'/%3E%3Crect x='34.5' y='0' width='2.4' height='26'/%3E%3Cpath d='M12.5 4l24.4-4v6l-24.4 4z'/%3E%3C/g%3E%3Ccircle cx='140' cy='36' r='2.5'/%3E%3Ccircle cx='50' cy='140' r='2'/%3E%3C/svg%3E"); }
+}
+#hdName::after { content: " ♪"; color: var(--heart); font-weight: 400; }
+.tabs button.on { color: var(--ink); }
+.tabs button.on::after { content: "♪"; font-size: 9px; line-height: 1; color: var(--heart); margin-top: -1px; }
+.tabs button { padding-bottom: 3px; }
