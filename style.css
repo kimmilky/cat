@@ -1,6 +1,6 @@
 /* 이현 — 카톡풍 메신저 */
 :root {
-  --chat-bg: #f8d3de;
+  --chat-bg: #fdf2f7;
   --page: #fff4f7;
   --surface: #ffffff;
   --surface-2: #fbe9ef;
@@ -24,31 +24,7 @@
   --paper-line: #f4dce4;
   --r: 15px;
   --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --chat-bg: #1d1a1d;
-    --page: #141214;
-    --surface: #221f22;
-    --surface-2: #2c282c;
-    --ink: #f3eaee;
-    --sub: #b39fa8;
-    --faint: #7d6d74;
-    --line: #352f34;
-    --ai: #2f2a2f;
-    --ai-ink: #f3eaee;
-    --chat-meta: #c08ea0;
-    --day-chip: rgba(247, 197, 211, .16);
-    --day-ink: #f7c5d3;
-    --shadow: 0 8px 30px rgba(0, 0, 0, .5);
-    --paper: #251f22;
-    --paper-line: #3c3036;
-    --me: #f7c5d3;
-    --me-ink: #1c1a1f;
-    --accent: #f7c5d3;
-    --accent-ink: #1c1a1f;
-  }
+  color-scheme: light;
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -70,7 +46,6 @@ svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width:
   body { background: #f3dfe6; }
   #app { box-shadow: 0 0 0 1px rgba(0,0,0,.06), 0 10px 40px rgba(0,0,0,.12); }
 }
-@media (min-width: 520px) and (prefers-color-scheme: dark) { body { background: #0d0e10; } }
 
 main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
 .tab { flex: 1; display: flex; flex-direction: column; min-height: 0; position: relative; }
@@ -98,7 +73,6 @@ main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
   display: grid; place-items: center; font-weight: 700; font-size: 15px; overflow: hidden;
 }
 .av.lg { width: 84px; height: 84px; border-radius: 32px; font-size: 32px; }
-@media (prefers-color-scheme: dark) { .av { background-color: #3a3238; } }
 
 /* ---------- 채팅 ---------- */
 .chat-scroll {
@@ -163,9 +137,6 @@ main { flex: 1; display: flex; flex-direction: column; min-height: 0; }
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
 }
 .pcard .cam { font-size: 20px; opacity: .85; }
-@media (prefers-color-scheme: dark) {
-  .pcard { background: linear-gradient(135deg, #4a4232 0%, #4a3540 50%, #2f3d55 100%); color: #ece6dd; }
-}
 
 .ooc {
   font-size: 11px; font-weight: 700; letter-spacing: .06em;
@@ -372,10 +343,7 @@ details.log summary { cursor: pointer; color: var(--sub); font-size: 13.5px; pad
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* ---------- 이현 테마: 분홍 + 검정 포인트 + 음표 ---------- */
-.chat-scroll { background: var(--chat-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' fill='%231c1a1f' fill-opacity='.08'%3E%3Cg transform='translate(28 40) rotate(-12)'%3E%3Cellipse cx='8' cy='30' rx='8' ry='6' transform='rotate(-20 8 30)'/%3E%3Crect x='14' y='2' width='2.6' height='28'/%3E%3Cpath d='M16 2c4 6 12 8 10 18-1-6-5-9-10-10z'/%3E%3C/g%3E%3Cg transform='translate(112 104) rotate(10)'%3E%3Cellipse cx='7' cy='30' rx='7' ry='5.5' transform='rotate(-20 7 30)'/%3E%3Cellipse cx='29' cy='26' rx='7' ry='5.5' transform='rotate(-20 29 26)'/%3E%3Crect x='12.5' y='4' width='2.4' height='26'/%3E%3Crect x='34.5' y='0' width='2.4' height='26'/%3E%3Cpath d='M12.5 4l24.4-4v6l-24.4 4z'/%3E%3C/g%3E%3Ccircle cx='140' cy='36' r='2.5'/%3E%3Ccircle cx='50' cy='140' r='2'/%3E%3C/svg%3E") repeat; background-size: 180px; }
-@media (prefers-color-scheme: dark) {
-  .chat-scroll { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' fill='%23f7c5d3' fill-opacity='.07'%3E%3Cg transform='translate(28 40) rotate(-12)'%3E%3Cellipse cx='8' cy='30' rx='8' ry='6' transform='rotate(-20 8 30)'/%3E%3Crect x='14' y='2' width='2.6' height='28'/%3E%3Cpath d='M16 2c4 6 12 8 10 18-1-6-5-9-10-10z'/%3E%3C/g%3E%3Cg transform='translate(112 104) rotate(10)'%3E%3Cellipse cx='7' cy='30' rx='7' ry='5.5' transform='rotate(-20 7 30)'/%3E%3Cellipse cx='29' cy='26' rx='7' ry='5.5' transform='rotate(-20 29 26)'/%3E%3Crect x='12.5' y='4' width='2.4' height='26'/%3E%3Crect x='34.5' y='0' width='2.4' height='26'/%3E%3Cpath d='M12.5 4l24.4-4v6l-24.4 4z'/%3E%3C/g%3E%3Ccircle cx='140' cy='36' r='2.5'/%3E%3Ccircle cx='50' cy='140' r='2'/%3E%3C/svg%3E"); }
-}
+.chat-scroll { background: var(--chat-bg) url("images/bg.jpg") center / cover no-repeat; }
 #hdName::after { content: " ♪"; color: var(--heart); font-weight: 400; }
 .tabs button.on { color: var(--ink); }
 .tabs button.on::after { content: "♪"; font-size: 9px; line-height: 1; color: var(--heart); margin-top: -1px; }
